@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27 07:48:09",
+  "last_updated": "2026-11-29 06:47:20",
   "timezone": "Asia/Shanghai",
   "total_articles": 157,
   "today_count": 0,
@@ -703,8 +703,8 @@
       "date": "2026-09-01",
       "summary": "APEC Committee on Trade and Investment",
       "categories": [
-        "地缘安全博弈",
         "数字贸易规则",
+        "地缘安全博弈",
         "2026中国年"
       ],
       "doc_type": [

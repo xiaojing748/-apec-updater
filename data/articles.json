@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 21:04:50",
+  "last_updated": "2026-12-04 00:43:27",
   "timezone": "Asia/Shanghai",
   "total_articles": 157,
   "today_count": 0,
@@ -113,8 +113,8 @@
       "date": "2026-11-17",
       "summary": "APEC Business Advisory Council",
       "categories": [
-        "地缘安全博弈",
-        "2026中国年"
+        "2026中国年",
+        "地缘安全博弈"
       ],
       "doc_type": [
         "regulation"
@@ -703,8 +703,8 @@
       "date": "2026-09-01",
       "summary": "APEC Committee on Trade and Investment",
       "categories": [
-        "2026中国年",
         "数字贸易规则",
+        "2026中国年",
         "地缘安全博弈"
       ],
       "doc_type": [
@@ -780,8 +780,8 @@
       "summary": "APEC senior officials concluded two days of deliberations in Dalian on Friday, advancing regional economic cooperation as trade uncertainty, geopolitical tensions and rapid technological change reshape the outlook for the Asia-Pacific",
       "categories": [
         "电信与网络治理",
-        "地缘安全博弈",
-        "2026中国年"
+        "2026中国年",
+        "地缘安全博弈"
       ],
       "doc_type": [
         "report",
